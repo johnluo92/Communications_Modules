@@ -4897,5 +4897,17 @@
         "DV"
       ]
     }
+  },
+  {
+    "id": "spglobal|https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500",
+    "source": "spglobal_pressroom",
+    "recorded_at": "2026-12-02T11:39:18.223904+00:00",
+    "date": "December 01, 2026",
+    "title": "Rocket Companies Set to Join S&P 500",
+    "url": "https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500",
+    "tickers": {
+      "additions": [],
+      "removals": []
+    }
   }
 ]
