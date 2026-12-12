@@ -82,6 +82,7 @@
     "December 2, 2013|ALLE|JCP",
     "December 2, 2016|EVHC|LM",
     "December 2, 2016|MAA|OI",
+    "December 2, 2026|SN|AES",
     "December 20, 2007|RRC|TRB",
     "December 20, 2011|TRIP|TLAB",
     "December 20, 2021|FDS|WU",
@@ -110,6 +111,7 @@
     "December 3, 2018|MXIM|AET",
     "December 31, 2008|OI|WB",
     "December 31, 2011|WPX|CPWR",
+    "December 4, 2026|RKT|TECH",
     "December 5, 2000|ABK|CCK",
     "December 5, 2000|AYE|GRA",
     "December 5, 2000|INTU|BS",
@@ -426,9 +428,9 @@
     "September 6, 2016|MTD|TYC",
     "September 8, 2016|CHTR|EMC"
   ],
-  "run_count": 37,
-  "last_run": "2026-12-05T04:02:35.013048+00:00",
-  "last_change_date": "October 30, 2026",
+  "run_count": 38,
+  "last_run": "2026-12-12T12:05:51.169104+00:00",
+  "last_change_date": "December 4, 2026",
   "last_heartbeat_month": "2026-12",
-  "last_changes_rows": 414
+  "last_changes_rows": 416
 }

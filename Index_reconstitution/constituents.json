@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-07T02:30:32.467979+00:00",
+  "as_of": "2026-12-12T12:05:52.107756+00:00",
   "count": 503,
   "constituents": [
     {
@@ -71,16 +71,6 @@
       "date_added": "2017-03-20",
       "cik": "0000002488",
       "founded": "1969"
-    },
-    {
-      "ticker": "AES",
-      "name": "AES Corporation",
-      "sector": "Utilities",
-      "sub_industry": "Independent Power Producers & Energy Traders",
-      "headquarters": "Arlington, Virginia",
-      "date_added": "1998-10-02",
-      "cik": "0000874761",
-      "founded": "1981"
     },
     {
       "ticker": "AFL",
@@ -621,16 +611,6 @@
       "date_added": "1999-06-29",
       "cik": "0000764478",
       "founded": "1966"
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne",
-      "sector": "Health Care",
-      "sub_industry": "Life Sciences Tools & Services",
-      "headquarters": "Minneapolis , Minnesota",
-      "date_added": "2021-08-30",
-      "cik": "0000842023",
-      "founded": "1976"
     },
     {
       "ticker": "BIIB",
@@ -3943,6 +3923,16 @@
       "founded": "2013"
     },
     {
+      "ticker": "RKT",
+      "name": "Rocket Companies",
+      "sector": "Financials",
+      "sub_industry": "Commercial & Residential Mortgage Finance",
+      "headquarters": "Detroit , Michigan",
+      "date_added": "2026-12-04",
+      "cik": "0001805284",
+      "founded": "1985"
+    },
+    {
       "ticker": "ROK",
       "name": "Rockwell Automation",
       "sector": "Industrials",
@@ -4081,6 +4071,16 @@
       "date_added": "2019-11-21",
       "cik": "0001373715",
       "founded": "2003"
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Household Appliances",
+      "headquarters": "Needham, Massachusetts",
+      "date_added": "2026-12-02",
+      "cik": "0001957132",
+      "founded": "1994"
     },
     {
       "ticker": "SHW",

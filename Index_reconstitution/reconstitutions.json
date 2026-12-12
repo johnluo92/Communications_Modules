@@ -4933,5 +4933,27 @@
       "additions": [],
       "removals": []
     }
+  },
+  {
+    "id": "sp500|December 4, 2026|RKT|TECH",
+    "source": "sp500_wikipedia",
+    "recorded_at": "2026-12-12T12:05:52.468498+00:00",
+    "date": "December 4, 2026",
+    "added_ticker": "RKT",
+    "added_name": "Rocket Companies",
+    "removed_ticker": "TECH",
+    "removed_name": "Bio-Techne",
+    "reason": "Merck KGaA acquired Bio-Techne."
+  },
+  {
+    "id": "sp500|December 2, 2026|SN|AES",
+    "source": "sp500_wikipedia",
+    "recorded_at": "2026-12-12T12:05:52.468498+00:00",
+    "date": "December 2, 2026",
+    "added_ticker": "SN",
+    "added_name": "SharkNinja",
+    "removed_ticker": "AES",
+    "removed_name": "AES Corporation",
+    "reason": "A consortium, including Global Infrastructure Partners and EQT Infrastructure, acquired AES Corp."
   }
 ]
