@@ -4955,5 +4955,17 @@
     "removed_ticker": "AES",
     "removed_name": "AES Corporation",
     "reason": "A consortium, including Global Infrastructure Partners and EQT Infrastructure, acquired AES Corp."
+  },
+  {
+    "id": "spglobal|https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600",
+    "source": "spglobal_pressroom",
+    "recorded_at": "2026-12-17T02:06:57.302647+00:00",
+    "date": "December 16, 2026",
+    "title": "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600",
+    "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600",
+    "tickers": {
+      "additions": [],
+      "removals": []
+    }
   }
 ]
