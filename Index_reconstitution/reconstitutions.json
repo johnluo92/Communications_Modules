@@ -4967,5 +4967,27 @@
       "additions": [],
       "removals": []
     }
+  },
+  {
+    "id": "sp500|December 21, 2026|LNG|ARE",
+    "source": "sp500_wikipedia",
+    "recorded_at": "2026-12-19T01:51:54.322829+00:00",
+    "date": "December 21, 2026",
+    "added_ticker": "LNG",
+    "added_name": "Cheniere Energy",
+    "removed_ticker": "ARE",
+    "removed_name": "Alexandria Real Estate Equities",
+    "reason": "Market capitalization changes."
+  },
+  {
+    "id": "sp500|December 21, 2026|ROIV|MOS",
+    "source": "sp500_wikipedia",
+    "recorded_at": "2026-12-19T01:51:54.322829+00:00",
+    "date": "December 21, 2026",
+    "added_ticker": "ROIV",
+    "added_name": "Roivant Sciences",
+    "removed_ticker": "MOS",
+    "removed_name": "Mosaic",
+    "reason": "Market capitalization changes."
   }
 ]

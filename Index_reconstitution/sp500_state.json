@@ -90,6 +90,8 @@
     "December 20, 2021|SEDG|HBI",
     "December 21, 2012|DLPH|TIE",
     "December 21, 2020|TSLA|AIV",
+    "December 21, 2026|LNG|ARE",
+    "December 21, 2026|ROIV|MOS",
     "December 22, 2022|STLD|ABMD",
     "December 22, 2025|CRH|LKQ",
     "December 22, 2025|CVNA|SOLS",
@@ -428,9 +430,9 @@
     "September 6, 2016|MTD|TYC",
     "September 8, 2016|CHTR|EMC"
   ],
-  "run_count": 38,
-  "last_run": "2026-12-12T12:05:51.169104+00:00",
-  "last_change_date": "December 4, 2026",
+  "run_count": 39,
+  "last_run": "2026-12-19T01:51:52.992186+00:00",
+  "last_change_date": "December 21, 2026",
   "last_heartbeat_month": "2026-12",
-  "last_changes_rows": 416
+  "last_changes_rows": 418
 }
