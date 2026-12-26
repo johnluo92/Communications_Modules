@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T12:05:52.107756+00:00",
+  "as_of": "2026-12-26T02:43:42.546578+00:00",
   "count": 503,
   "constituents": [
     {
@@ -130,16 +130,6 @@
       "headquarters": "Charlotte, North Carolina",
       "date_added": "2016-07-01",
       "cik": "0000915913",
-      "founded": "1994"
-    },
-    {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
-      "sub_industry": "Office REITs",
-      "headquarters": "Pasadena, California",
-      "date_added": "2017-03-20",
-      "cik": "0001035443",
       "founded": "1994"
     },
     {
@@ -971,6 +961,16 @@
       "date_added": "2016-09-08",
       "cik": "0001091667",
       "founded": "1993"
+    },
+    {
+      "ticker": "LNG",
+      "name": "Cheniere Energy",
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation",
+      "headquarters": "Houston , Texas",
+      "date_added": "2026-12-21",
+      "cik": "0000003570",
+      "founded": "1996"
     },
     {
       "ticker": "CVX",
@@ -3203,16 +3203,6 @@
       "founded": "1935"
     },
     {
-      "ticker": "MOS",
-      "name": "Mosaic Company (The)",
-      "sector": "Materials",
-      "sub_industry": "Fertilizers & Agricultural Chemicals",
-      "headquarters": "Tampa, Florida",
-      "date_added": "2011-09-26",
-      "cik": "0001285785",
-      "founded": "2004 (1865 / 1909)"
-    },
-    {
       "ticker": "MSI",
       "name": "Motorola Solutions",
       "sector": "Information Technology",
@@ -3941,6 +3931,16 @@
       "date_added": "2000-03-12",
       "cik": "0001024478",
       "founded": "1903"
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "headquarters": "New York City , New York",
+      "date_added": "2026-12-21",
+      "cik": "0001635088",
+      "founded": "2014"
     },
     {
       "ticker": "ROL",
