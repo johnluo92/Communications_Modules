@@ -4989,5 +4989,17 @@
     "removed_ticker": "MOS",
     "removed_name": "Mosaic",
     "reason": "Market capitalization changes."
+  },
+  {
+    "id": "spglobal|https://press.spglobal.com/2026-12-28-Flex-Set-to-Join-S-P-500-IonQ-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600",
+    "source": "spglobal_pressroom",
+    "recorded_at": "2026-12-28T23:14:47.615988+00:00",
+    "date": "December 28, 2026",
+    "title": "Flex Set to Join S&P 500; IonQ to Join S&P MidCap 400; Others to Join S&P SmallCap 600",
+    "url": "https://press.spglobal.com/2026-12-28-Flex-Set-to-Join-S-P-500-IonQ-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600",
+    "tickers": {
+      "additions": [],
+      "removals": []
+    }
   }
 ]
